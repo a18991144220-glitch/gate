@@ -51,7 +51,7 @@ VPNGATE_MIRROR = os.environ.get(
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json",
 )
 # 已部署的 Cloudflare Worker 检测接口 (GET /check?proxyip=host:port, 实测确认)
-WORKER_CHECK_URL = os.environ.get("CHECK_WORKER", "https://check.helei.kdns.fr/check?sstp=vpn:vpn@")
+WORKER_CHECK_URL = os.environ.get("CHECK_WORKER", "https://ch.sanliupizi.ccwu.cc/check?sstp=vpn:vpn@")
 CONCURRENCY = max(1, int(os.environ.get("CHECK_CONCURRENCY", "32")))   # 与 Worker 网页端一致的并发模型
 CHECK_TIMEOUT = float(os.environ.get("CHECK_TIMEOUT", "90"))          # 单请求客户端超时 (秒)
 MAX_CHECK_NODES = int(os.environ.get("MAX_CHECK_NODES", "0"))         # 0=不限; 本地测试可设小值
@@ -460,7 +460,7 @@ EDGE_HOSTS = [
     h.strip()
     for h in os.environ.get(
         "EDGE_HOSTS",
-        "saas.072159.xyz:443,hzytjy.cn:443,ali.nonull.pp.ua:443,auto.dolby.dpdns.org:443,"
+        "www.broadcom.com:443,openai.com:443,www.udacity.com:443,www.gov.il:443,53.fs1.hubspotusercontent-na1.net:443,uspto.gov:443,www.zendesk.com:443,www.vmware.com:443,www.shopify.com:443,mfa.gov.ua:443,www.sage.com:443,www.leics.police.uk:443,spring.io:443,kickstarter.com:443,coreweave.com:443,linear.app:443,www.giannidelprete.it:443,stores.staples.com:443,www.wto.org:443,academy.7shifts.com:443,bbs.alipansou.com:443,cf.xreak.top:443,api.gzcrtw.com:443,cf.3666888.xyz:443,tt.78607323.xyz:443,auto.dolby.dpdns.org:443,kwiat.com:443,snipaste1.speedip.eu.org:443,cdnjs.loli.net:443,syncfusion.com:443,www.acces-maroc.ma:443,www.spacex.com:443,s.ee:443,japan.com:443,example.com:443,static.elfsight.com:443,debot.ai:443,hentaiverse.org:443,uptimerobot.com:443,a.pub.network:443,aftership.com:443,"
         "cdn.cnno.de:443,saas.sin.fan:443,cf.777791.xyz:443",
     ).split(",")
     if h.strip()
